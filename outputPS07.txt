@@ -1,0 +1,41 @@
+Test Case 1
+Goal Reached: Yes
+Path: (0, 0) -> (0, 1) -> (0, 2) -> (0, 3) -> (1, 3) -> (2, 3) -> (3, 3)
+Path Length: 6
+Nodes Expanded: 6
+
+Test Case 2
+Goal Reached: Yes
+Path: (0, 0) -> (0, 1) -> (0, 2) -> (0, 3) -> (0, 4) -> (1, 4) -> (2, 4) -> (3, 4) -> (4, 4)
+Path Length: 8
+Nodes Expanded: 8
+
+Test Case 3
+Goal Reached: Yes
+Path: (0, 0)
+Path Length: 0
+Nodes Expanded: 0
+
+Test Case 4
+Goal Reached: No
+Path: Not found
+Path Length: N/A
+Nodes Expanded: 3
+
+Test Case 5
+Goal Reached: Yes
+Path: (0, 0) -> (1, 0) -> (2, 0) -> (3, 0)
+Path Length: 3
+Nodes Expanded: 3
+
+Test Case 6
+Goal Reached: Yes
+Path: (0, 0) -> (0, 1) -> (0, 2) -> (0, 3) -> (0, 4) -> (0, 5) -> (0, 6) -> (0, 7) -> (0, 8) -> (0, 9) -> (1, 9) -> (2, 9) -> (3, 9) -> (4, 9) -> (5, 9) -> (6, 9) -> (7, 9) -> (8, 9) -> (9, 9)
+Path Length: 18
+Nodes Expanded: 18
+
+Test Case 7
+Goal Reached: Yes
+Path: (0, 0) -> (1, 0) -> (1, 1)
+Path Length: 2
+Nodes Expanded: 2

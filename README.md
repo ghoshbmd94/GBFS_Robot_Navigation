@@ -87,3 +87,11 @@ python PS07_GBFS.py
 ```
 
 The program reads `inputPS07.txt` and creates `outputPS07.txt`.
+
+To run the additional cases in `additional_inputPS07.txt` without changing `PS07_GBFS.py`, run:
+
+```bash
+python run_additional_input.py
+```
+
+This creates `additional_outputPS07.txt`.
