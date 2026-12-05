@@ -1,7 +1,7 @@
 # Test Report
 
 **PS07 – Intelligent Robot Navigation Using Greedy Best-First Search**
-AIMLCZG557 · Assignment 1 · Test input: `inputPS07.txt` (7 test cases) · Program: `PS07_GBFS_Submission.py`
+AIMLCZG557 · Assignment 1 · Test input: `inputPS07.txt` (7 test cases) · Program: `PS07_GBFS.py`
 
 ## Conventions and verification
 
