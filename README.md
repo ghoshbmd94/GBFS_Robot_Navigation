@@ -50,6 +50,30 @@ Nodes Expanded: 6
 
 The output displays whether the goal was reached, the path and path length when a path exists, and the number of nodes expanded during the search.
 
+## Grid Example
+
+| | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **0** | **S** | . | . | . |
+| **1** | **•** | **#** | . | . |
+| **2** | **•** | **#** | . | . |
+| **3** | **•** | **•** | **•** | **G** |
+
+### Legend
+
+- `S`: Start position
+- `G`: Goal position
+- `•`: Position included in the path
+- `#`: Obstacle
+- `.`: Open grid position
+
+This example represents a `4 x 4` grid with:
+
+- Start: `(0,0)`
+- Goal: `(3,3)`
+- Obstacles: `(1,1)` and `(1,2)`
+- One possible path: `(0,0) -> (0,1) -> (0,2) -> (0,3) -> (1,3) -> (2,3) -> (3,3)`
+
 ## Running the Program
 
 Requirements:
